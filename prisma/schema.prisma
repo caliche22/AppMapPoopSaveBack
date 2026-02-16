@@ -55,3 +55,15 @@ model Review {
   user      User     @relation(fields: [userId], references: [id])
   place     Place    @relation(fields: [placeId], references: [id])
 }
+
+model Advertisement {
+  id          String   @id @default(uuid())
+  title       String
+  description String
+  imageUrl    String
+  latitude    Float
+  longitude   Float
+  contactName String?
+  active      Boolean  @default(true)
+  createdAt   DateTime @default(now())
+}

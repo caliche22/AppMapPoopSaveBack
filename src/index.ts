@@ -13,7 +13,10 @@ app.use(express.json());
 
 app.use('/api/auth', authRoutes);
 import placeRoutes from './routes/placeRoutes';
+import adRoutes from './routes/adRoutes';
+
 app.use('/api/places', placeRoutes);
+app.use('/api/ads', adRoutes);
 
 app.get('/', (req, res) => {
     res.send('API is running...');
